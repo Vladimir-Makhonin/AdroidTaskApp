@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_new_tarea"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Acerca de"
+        app:showAsAction="ifRoom" />
+
+
+    <item
+        android:id="@+id/action_lista"
+        android:icon="@drawable/baseline_checklist_24"
+        android:title="@string/action_lista"
+        app:showAsAction="always|never" />
+
+    <item android:title="@string/action_idioma"
+        android:id="@+id/action_idioma"/>
+
+    <item android:title="@string/action_fuente"
+        android:id="@+id/action_fuente"/>
+
+</menu>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Menu</string>
+    <string name="action_new_tarea">Add Task</string>
+    <string name="action_lista">Completed Tasks</string>
+    <string name="act3_btn_volver">Back</string>
+    <string name="action_idioma">Lenguage</string>
+    <string name="act1_btn_addTarea">Add</string>
+    <string name="action_fuente">Font</string>
+    <string name="act2_tv_tarea">New Task</string>
+    <string name="act2_et_fechaTarea">Task Date: \"YYYY-MM-DD HH:MM:SS\"</string>
+    <string name="act2_et_detTarea">Detaills</string>
+    <string name="act2_et_nombreTarea">Task Name</string>
+    <string name="act2_et_desTarea">Description</string>
+    <string name="act2_chb_completada">Completed</string>
+    <string name="act2_btn_guardar">Save</string>
+    <string name="act2_btn_borrar">Delete</string>
+    <string name="cabeceraTarea">Task</string>
+    <string name="cmCompletada">Done</string>
+    <string name="cmBorrar">Delete</string>
+    <string name="cmEnviar">Send</string>
+    <string name="act4_tv_tarea">Edit Task</string>
+    <string name="act4_et_nombreTarea">Task Name</string>
+    <string name="act4_et_fechaTarea">Task Date</string>
+    <string name="act4_btn_guardar">Update</string>
+    <string name="act4_btn_borrar">Delete</string>
+    <string name="act4_et_desTarea">Description</string>
+    <string name="segfrag_tvDescripcion">Description</string>
+    <string name="segfrag_tvFecha">Date</string>
+    <string name="tareas_completadas">Completed Tasks</string>
+    <string name="nombre_toolbar">Tasks</string>
+</resources>

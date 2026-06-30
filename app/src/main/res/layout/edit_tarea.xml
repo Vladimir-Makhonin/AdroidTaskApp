@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".EditTarea">
+
+    <TextView
+        android:id="@+id/act4_tv_tarea"
+
+        android:layout_width="match_parent"
+        android:layout_height="57dp"
+        android:background="#FF5722"
+        android:text="@string/act4_tv_tarea"
+        android:textAlignment= "center"
+        android:textAllCaps="true"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/act4_et_nombreTarea"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0" />
+
+    <EditText
+        android:id="@+id/act4_et_nombreTarea"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="@string/act4_et_nombreTarea"
+        android:padding="12dp"
+        android:layout_margin="16dp"
+        app:layout_constraintVertical_bias="1.55"
+        app:layout_constraintHorizontal_bias="0.2"
+        app:layout_constraintBottom_toTopOf="@+id/act4_et_fechaTarea"
+        app:layout_constraintTop_toBottomOf="@+id/act4_tv_tarea"
+
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+
+        />
+
+    <EditText
+        android:id="@+id/act4_et_fechaTarea"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="@string/act4_et_fechaTarea"
+        android:padding="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toBottomOf="@id/act4_et_nombreTarea"
+        app:layout_constraintVertical_bias="0.7"/>
+
+    <EditText
+        android:id="@+id/act4_et_desTarea"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:hint="@string/act4_et_desTarea"
+        android:padding="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toBottomOf="@id/act4_et_fechaTarea"
+        app:layout_constraintVertical_bias="0.7"/>
+
+
+    <Button
+        android:id="@+id/act4_btn_guardar"
+        android:layout_width="127dp"
+        android:layout_height="80dp"
+        android:layout_margin="16dp"
+        android:layout_marginStart="229dp"
+        android:backgroundTint="@color/orange"
+
+        android:text="@string/act4_btn_guardar"
+        android:textColor="@color/black"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/act4_btn_borrar"
+        />
+
+    <Button
+        android:id="@+id/act4_btn_borrar"
+        android:layout_width="127dp"
+        android:layout_height="80dp"
+        android:layout_margin="16dp"
+        android:backgroundTint="@color/orange"
+        android:text="@string/act4_btn_borrar"
+        android:textColor="@color/black"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/act4_btn_guardar"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

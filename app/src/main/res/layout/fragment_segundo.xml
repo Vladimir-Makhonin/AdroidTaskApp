@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".SegundoFragment"
+    android:background="#F49E83">
+
+    <!-- TextView que muestra la fecha de la tarea -->
+    <TextView
+
+        android:id="@+id/segfrag_tvFecha"
+        android:layout_width="144dp"
+        android:layout_height="55dp"
+        android:background="@color/blue"
+        android:text="@string/segfrag_tvFecha"
+        android:textAlignment="center"
+        android:textSize="18sp"
+        tools:layout_editor_absoluteX="143dp"
+        tools:layout_editor_absoluteY="625dp" />
+
+    <!-- TextView que muestra la descripción de la tarea -->
+    <TextView
+        android:id="@+id/segfrag_tvDescripcion"
+        android:layout_width="match_parent"
+        android:layout_height="156dp"
+        android:text="@string/segfrag_tvDescripcion"
+        android:background="@color/blue"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="730dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

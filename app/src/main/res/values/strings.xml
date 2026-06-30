@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">TareasPLus_Vladimir_Makhonin</string>
+
+    <string name="nombre_toolbar">Tareas</string>
+
+    <string name="action_new_tarea">Nueva Tarea</string>
+    <string name="tareas_completadas">Tareas completadas</string>
+    <string name="action_lista">Tareas completadas</string>
+    <string name="action_idioma">Idioma</string>
+    <string name="action_fuente">Fuente</string>
+    <string name="act1_btn_addTarea">Añadir</string>
+    <string name="act3_btn_volver">Volver</string>
+    <string name="act2_tv_tarea">Nueva Tarea</string>
+    <string name="act2_et_nombreTarea">Nombre Tarea</string>
+    <string name="act2_et_fechaTarea">Fecha Tarea: "AAAA-MM-DD HH:MM:SS"</string>
+    <string name="act2_et_desTarea">Descripción</string>
+    <string name="act2_chb_completada">Completada</string>
+    <string name="act2_btn_guardar">Guardar</string>
+    <string name="act2_btn_borrar">Borrar</string>
+    <string name="cabeceraTarea">Tarea</string>
+    <string name="cmCompletada">Completada</string>
+    <string name="cmBorrar">Borrar</string>
+    <string name="cmEnviar">Enviar</string>
+    <string name="act4_tv_tarea">Modificar Tarea</string>
+    <string name="act4_et_nombreTarea">Nombre Tarea</string>
+    <string name="act4_et_fechaTarea">Fecha Tarea</string>
+    <string name="act4_btn_guardar">Actualizar</string>
+    <string name="act4_btn_borrar">Borrar</string>
+    <string name="act4_et_desTarea">Descripción</string>
+    <string name="segfrag_tvDescripcion">Descripción</string>
+    <string name="segfrag_tvFecha">Fecha</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="act2_et_detTarea">Detalles</string>
+
+</resources>
